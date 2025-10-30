@@ -22,37 +22,94 @@
         }
 
 
-        .lbl input:checked + label {
+        .lbl input:checked+label {
             background-color: #B3F311 !important;
+        }
+
+        .lbl {
+            transition: 500ms;
+        }
+
+        .lbl:hover {
+            border-color: #B3F311;
+            color: #B3F311;
+            background-color: #b3f3111b;
+            box-shadow: 0 0 50px #b3f31150;
+            transform: scale(1.15);
+        }
+
+        .lbl input {
+            position: relative;
+            bottom: 30px;
+            right: 50px;
+            width: 20px;
+            height: 20px;
+            accent-color: #B3F311;
         }
     </style>
 </head>
 
-<body class="bg-[#040016] text-white flex flex-col gap-10  items-center pl-[5vw] pr-[5vw] pt-5">
-    <h1>simpleQuiz</h1>
-    <div id="container" class="container border-1 border-white rounded-xl w-full h-150 flex flex-col items-center justify-around">
-        <div><span id="counter" class="text-2xl font-bold">20</span> s</div>
-        <p id="question" class="text-center text-2xl">1. What is the correct way to declare a variable in JavaScript?
-        </p>
-        <div class="w-2/3  flex gap-2 justify-around flex-wrap">
-            <label 
-                class=" border-1 border-white pr-15 pl-15 pt-10 pb-10 rounded-xl cursor-pointer w-full md:w-auto lbl">
-                <input class="radio" type="radio" name="1" id="opt1" value="let var=7;" ><span class="writenOption"> let var=7;</span>
-            </label>
-            <label 
-                class=" border-1 border-white pr-15 pl-15 pt-10 pb-10 rounded-xl cursor-pointer w-full md:w-auto lbl">
-                <input class="radio" type="radio" name="1" id="opt2" value="int a;"> <span class="writenOption">int a;</span>
-            </label>
-            <label 
-                class=" border-1 border-white pr-15 pl-15 pt-10 pb-10 rounded-xl cursor-pointer w-full md:w-auto lbl">
-                <input class="radio" type="radio" name="1" id="opt3" value="const a=6;"><span class="writenOption">const a=6;</span>
-            </label>
-            <label 
-                class=" border-1 border-white pr-15 pl-15 pt-10 pb-10 rounded-xl  cursor-pointer w-full md:w-auto lbl">
-                <input class="radio" type="radio" name="1" id="opt4" value="let a=5;"><span class="writenOption">let a=5;</span>
-            </label>
+<body>
+    <div id="quiz"
+        class="w-full h-full bg-[#040016] text-white flex flex-col gap-10  items-center pl-[5vw] pr-[5vw] pt-5"
+        style="height: 100vh; ">
+        <h1>simpleQuiz</h1>
+        <div id="container"
+            class="container border-1 border-white rounded-xl w-full h-150 flex flex-col items-center justify-around">
+            <div><span id="counter" class="text-2xl font-bold">20</span> s</div>
+            <h5>be carful if you click on answer will be considerated you will pass to the next quation directly
+            </h5>
+            <p id="question" class="text-center text-2xl">1. What is the correct way to declare a variable in
+                JavaScript?
+            </p>
+            <div class="w-2/3  flex gap-2 justify-around flex-wrap">
+                <label
+                    class=" border-1 border-white pr-15 pl-15 pt-10 pb-10 rounded-xl cursor-pointer w-full md:w-auto lbl">
+                    <input class="radio" type="radio" name="1" id="opt1" value="let var=7;"><span class="writenOption">
+                        let var=7;</span>
+                </label>
+                <label
+                    class=" border-1 border-white pr-15 pl-15 pt-10 pb-10 rounded-xl cursor-pointer w-full md:w-auto lbl">
+                    <input class="radio" type="radio" name="1" id="opt2" value="int a;"> <span class="writenOption">int
+                        a;</span>
+                </label>
+                <label
+                    class=" border-1 border-white pr-15 pl-15 pt-10 pb-10 rounded-xl cursor-pointer w-full md:w-auto lbl">
+                    <input class="radio" type="radio" name="1" id="opt3" value="const a=6;"><span
+                        class="writenOption">const a=6;</span>
+                </label>
+                <label
+                    class=" border-1 border-white pr-15 pl-15 pt-10 pb-10 rounded-xl  cursor-pointer w-full md:w-auto lbl">
+                    <input class="radio" type="radio" name="1" id="opt4" value="let a=5;"><span class="writenOption">let
+                        a=5;</span>
+                </label>
+            </div>
         </div>
     </div>
+    <div id="resultat" class="bg-[#040016] text-white flex flex-col gap-10  items-center pl-[5vw] pr-[5vw] pt-5 "
+        style="height: 100vh;display: none;">
+        <h1>simpleQuiz</h1>
+        <div class="container border-1 border-white rounded-xl w-full h-150 flex flex-col items-center justify-around">
+            <div id="chart" class="flex justify-around border-b-1 w-[60%] h-[60%]">
+                <div class="flex flex-col justify-end w-[10%] h-full">
+                    <p id="sahihNbr" style="align-self: center;"></p>
+                    <div id="shih" class="w-full">
+                    </div>
+                </div>
+                <div class="flex flex-col justify-end w-[10%] h-full">
+                    <p id="ghalatNbr" style="align-self: center;"></p>
+                    <div id="ghalat" class="w-full" style="height: 10%; background-color:red;">
+                    </div>
+                </div>
+                <div class="flex flex-col justify-end  w-[10%] h-full">
+                    <p id="fatLw9tNbr" style="align-self: center;"></p>
+                    <div id="fatLw9t" class="w-full">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
 </body>
 
 </html>

@@ -78,7 +78,7 @@ const timer = setInterval(() => {
             if (!next(radio.name)) {
                 clearInterval(timer)
                 return
-            } 
+            }
             time = 20;
         } else if (time === 0) {
             outoftime++;
@@ -101,7 +101,7 @@ function next(rdName) {
     console.log("this is the q number:", hello);
 
     if (parseInt(hello) == 11) {
-        container.innerHTML = "we finished <br> you have "+ correct + "correct answer <br>and "+incorrect+"incorrect <br>and you have "+outoftime+" out of time";
+        makeChart(correct, incorrect, outoftime)
         return false;
     }
     qtext.innerText = quizQuations[hello].quation
@@ -113,6 +113,32 @@ function next(rdName) {
         writenOpt[i].innerText = quizQuations[hello].Options[i];
     }
     return true;
+}
+
+function makeChart(correct, incorrect, outoftime) {
+    //make the quiz in disply none
+    document.getElementById("quiz").style.display="none";
+    document.getElementById("resultat").style.display=""
+    //make correct chart
+    let shih = document.getElementById('shih')
+    let a = correct * 10;
+    shih.style.height = a + '%';
+    shih.style.backgroundColor = 'green';
+    document.getElementById("sahihNbr").textContent=a+"%"
+    //make incorrect chart
+    let ghalat = document.getElementById('ghalat')
+    let b = incorrect * 10;
+    ghalat.style.height = b + '%';
+    ghalat.style.backgroundColor = 'red';
+    document.getElementById("ghalatNbr").textContent=b+"%"
+    //make out of time chart
+    let fatLw9t = document.getElementById('fatLw9t')
+    let c = outoftime * 10;
+        console.log(c)
+
+    fatLw9t.style.height = c + '%';
+    fatLw9t.style.backgroundColor = 'yellow';
+    document.getElementById("fatLw9tNbr").textContent=c+"%"
 }
 
 
