@@ -1,0 +1,99 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&display=swap" rel="stylesheet">
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.13.1/font/bootstrap-icons.min.css"
+    integrity="sha512-t7Few9xlddEmgd3oKZQahkNI4dS6l80+eGEzFQiqtyVYdvcSG2D3Iub77R20BdotfRPA9caaRkg1tyaJiPmO0g=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <style>
+    body {
+      background-color: #040016;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      justify-content: center;
+      align-items: center;
+      padding: 20vh 20vw;
+    }
+
+    h1 {
+      font-family: 'luckiest Guy', sans-serif;
+      font-size: 35px;
+      background: linear-gradient(to right, #B3F311, #FFFFFF, #B3F311, #C3C3C3, #B3F311);
+      -webkit-background-clip: text;
+      background-size: 300% 300%;
+      background-clip: text;
+      color: transparent;
+      animation: gradient-animation 3s  ease-in-out infinite;
+      animation-delay: 2s;
+    }
+    @keyframes gradient-animation {
+    0% {
+        background-position: 0% 150%;
+    }
+
+    100% {
+        background-position: 150% 0%;
+    }
+}
+
+    button {
+      background-color: #040016;
+      border: 2px solid white;
+      border-style: dashed;
+      border-radius: 20px;
+      padding: 15px 30px;
+      color: #B3F311;
+      font-family: 'luckiest Guy', sans-serif;
+      transition: 500ms;
+    }
+
+    button i {
+      transition: 500ms;
+    }
+
+    button:hover i {
+      padding-left: 20px;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    button:hover {
+      background-color: #B3F311;
+      border: 2px solid transparent;
+      border-radius: 20px;
+      padding: 10x 25px;
+      transform: scale(1.1);
+      color: black;
+      font-family: 'luckiest Guy', sans-serif;
+      box-shadow: 0 0 100px #b3f31174;
+    }
+
+    p {
+      text-align: center;
+      font-size: 20px;
+
+    }
+  </style>
+</head>
+
+<body>
+  <h1>simpleQuiz</h1>
+  <p>Ready to test your JavaScript skills? 🎯SimpleQuiz is a fun and interactive way to challenge yourself and learn
+    more about how JavaScript really works — from the basics to advanced concepts. Each quiz is designed to help you
+    think like a real developer, understand tricky code snippets, and improve your logic step by step.Start your
+    journey today and see how much of a JS master you truly are! 💪✨</p>
+  <button><a href="/quiz.html">start<i class="bi bi-caret-right-fill"></i></a></button>
+</body>
+
+</html>

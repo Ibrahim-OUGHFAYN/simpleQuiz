@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&display=swap" rel="stylesheet">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.13.1/font/bootstrap-icons.min.css"
+        integrity="sha512-t7Few9xlddEmgd3oKZQahkNI4dS6l80+eGEzFQiqtyVYdvcSG2D3Iub77R20BdotfRPA9caaRkg1tyaJiPmO0g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="index.js" defer></script>
+
+    <style>
+        h1 {
+            font-family: 'luckiest Guy', sans-serif;
+            font-size: 30px;
+        }
+
+
+        .lbl input:checked + label {
+            background-color: #B3F311 !important;
+        }
+    </style>
+</head>
+
+<body class="bg-[#040016] text-white flex flex-col gap-10  items-center pl-[5vw] pr-[5vw] pt-5">
+    <h1>simpleQuiz</h1>
+    <div id="container" class="container border-1 border-white rounded-xl w-full h-150 flex flex-col items-center justify-around">
+        <div><span id="counter" class="text-2xl font-bold">20</span> s</div>
+        <p id="question" class="text-center text-2xl">1. What is the correct way to declare a variable in JavaScript?
+        </p>
+        <div class="w-2/3  flex gap-2 justify-around flex-wrap">
+            <label 
+                class=" border-1 border-white pr-15 pl-15 pt-10 pb-10 rounded-xl cursor-pointer w-full md:w-auto lbl">
+                <input class="radio" type="radio" name="1" id="opt1" value="let var=7;" ><span class="writenOption"> let var=7;</span>
+            </label>
+            <label 
+                class=" border-1 border-white pr-15 pl-15 pt-10 pb-10 rounded-xl cursor-pointer w-full md:w-auto lbl">
+                <input class="radio" type="radio" name="1" id="opt2" value="int a;"> <span class="writenOption">int a;</span>
+            </label>
+            <label 
+                class=" border-1 border-white pr-15 pl-15 pt-10 pb-10 rounded-xl cursor-pointer w-full md:w-auto lbl">
+                <input class="radio" type="radio" name="1" id="opt3" value="const a=6;"><span class="writenOption">const a=6;</span>
+            </label>
+            <label 
+                class=" border-1 border-white pr-15 pl-15 pt-10 pb-10 rounded-xl  cursor-pointer w-full md:w-auto lbl">
+                <input class="radio" type="radio" name="1" id="opt4" value="let a=5;"><span class="writenOption">let a=5;</span>
+            </label>
+        </div>
+    </div>
+</body>
+
+</html>
